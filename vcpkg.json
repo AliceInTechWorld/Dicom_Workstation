@@ -1,0 +1,8 @@
+﻿{
+  "name": "dicom-workstation",
+  "version": "0.1.0",
+  "dependencies": [ 
+	"dcmtk",
+	"qtbase"
+   ]
+}
