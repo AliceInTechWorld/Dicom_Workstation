@@ -19,6 +19,15 @@ target_include_directories(Dicom_Workstation PRIVATE include)
 # Link all the Qt libraries to the program.
 target_link_libraries(Dicom_Workstation PRIVATE Qt6::Widgets DCMTK::DCMTK)
 
+# Copy Qt's plugins next to the .exe after each build.
+# Qt needs "platforms" to open a window and "styles" for the modern Windows look.
+set(QT_PLUGIN_SRC "${VCPKG_INSTALLED_DIR}/${VCPKG_TARGET_TRIPLET}/$<$<CONFIG:Debug>:debug/>Qt6/plugins")
+
+add_custom_command(TARGET Dicom_Workstation POST_BUILD
+    COMMAND ${CMAKE_COMMAND} -E copy_directory "${QT_PLUGIN_SRC}/platforms" "$<TARGET_FILE_DIR:Dicom_Workstation>/platforms"
+    COMMAND ${CMAKE_COMMAND} -E copy_directory "${QT_PLUGIN_SRC}/styles"    "$<TARGET_FILE_DIR:Dicom_Workstation>/styles"
+)
+
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   #set_property(TARGET Dicom_Workstation PROPERTY CXX_STANDARD 20)
 
