@@ -5,6 +5,12 @@
 # Generate extra C++ code for adding Q Objects line signals & slots using MOC (meta-object compiler)
 set(CMAKE_AUTOMOC ON)
 
+# Turn .ui designer files into C++ automatically
+set(CMAKE_AUTOUIC ON)
+
+# Build .qrc resource files (in \icons) into the program
+set(CMAKE_AUTORCC ON)
+
 # Find the Qt & DCMTK packages
 find_package(Qt6 REQUIRED COMPONENTS Widgets)
 find_package(DCMTK CONFIG REQUIRED)
@@ -12,9 +18,16 @@ find_package(DCMTK CONFIG REQUIRED)
 # Add source to this project's executable.
 add_executable (Dicom_Workstation 
 				"src/main.cpp"
-)
+				"src/view/MainWindow.cpp"
+				"src/view/MainWindow.ui"
+				"include/dw/app/view/MainWindow.h"
+				"include/dw/app/Constants.h"
+				"resources/resources.qrc"
+				resources/theme/Base.qss)
+
 # Where the compiler looks for headers (#include "dw/...").
-target_include_directories(Dicom_Workstation PRIVATE include)
+#target_include_directories(Dicom_Workstation PRIVATE include)
+target_include_directories(Dicom_Workstation PRIVATE include/dw/app)
 
 # Link all the Qt libraries to the program.
 target_link_libraries(Dicom_Workstation PRIVATE Qt6::Widgets DCMTK::DCMTK)

@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>icons/folder-open.png</file>
+        <file>icons/app-icon.png</file>
+    </qresource>
+    <qresource prefix="/theme">
+        <file>theme/Base.qss</file>
+    </qresource>
+</RCC>

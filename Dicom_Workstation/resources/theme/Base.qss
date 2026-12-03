@@ -1,0 +1,14 @@
+QWidget {
+    background-color: #05111F;
+    color: #FFFFFF;
+}
+
+QMenuBar::item {
+    padding: 8px 14px;
+}
+
+QDockWidget::title {
+    background-color: #0C1B30;
+    padding: 10px;
+    text-align: left;
+}

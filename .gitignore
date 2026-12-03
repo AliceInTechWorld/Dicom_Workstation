@@ -364,3 +364,7 @@ FodyWeavers.xsd
 
 # Skip DICOM files while committing to GIT.
 *.dcm
+
+# Skip all Qt Creator settings and autosave files
+*.qtcreator/
+*.autosave
