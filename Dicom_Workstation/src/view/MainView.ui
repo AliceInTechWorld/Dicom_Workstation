@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ui version="4.0">
- <class>MainWindow</class>
- <widget class="QMainWindow" name="MainWindow">
+ <class>MainView</class>
+ <widget class="QMainWindow" name="MainView">
   <property name="geometry">
    <rect>
     <x>0</x>
@@ -82,27 +82,6 @@
     <bool>false</bool>
    </attribute>
    <addaction name="actionOpenFile"/>
-  </widget>
-  <widget class="QDockWidget" name="studyBrowserDock">
-   <property name="autoFillBackground">
-    <bool>true</bool>
-   </property>
-   <property name="windowTitle">
-    <string>Study Browser</string>
-   </property>
-   <attribute name="dockWidgetArea">
-    <number>1</number>
-   </attribute>
-   <widget class="QWidget" name="dockWidgetContents">
-    <property name="layoutDirection">
-     <enum>Qt::LayoutDirection::LeftToRight</enum>
-    </property>
-    <layout class="QVBoxLayout" name="verticalLayout">
-     <item>
-      <widget class="QTreeView" name="PatientTree"/>
-     </item>
-    </layout>
-   </widget>
   </widget>
   <action name="actionSave">
    <property name="text">

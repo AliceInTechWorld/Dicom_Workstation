@@ -8,7 +8,7 @@
 #include <QFile>
 #include <QFont>
 #include <QIcon>
-#include "view/MainWindow.h"
+#include "view/MainView.h"
 #include "Constants.h"
 
 using dw::app::Constants;
@@ -30,16 +30,16 @@ int main(int argc, char* argv[]) {
     // Set the style of the main window.
     app.setStyle("Fusion");
 
-    // Look and feel: loaded from resources/theme/base.qss
+    // Load the style for this View.
     QFile styleFile(":/theme/theme/Base.qss");
     if(styleFile.open(QFile::ReadOnly)) {
         app.setStyleSheet(styleFile.readAll());
         styleFile.close();
     } else {
-        qWarning("Style sheet not found");
+        qWarning("Style sheet not found for MainView");
     }
 
-	MainWindow mainWindow;
+    MainView mainWindow;
 	mainWindow.showMaximized();
 
 	// TODO : size needs to be adjusted to the screen size. 
