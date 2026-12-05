@@ -12,3 +12,13 @@ QDockWidget::title {
     padding: 10px;
     text-align: left;
 }
+
+QToolButton {
+    padding: 4px 10px;           /* Space inside each button, around its icon and text */
+}
+
+QToolBar::separator {
+    background-color: #ffffff;   /* Line colour */
+    width: 2px;                  /* Line thickness */
+    margin: 6px 12px;            /* Space above/below and left/right */
+}

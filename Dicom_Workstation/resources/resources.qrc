@@ -2,6 +2,20 @@
     <qresource prefix="/icons">
         <file>icons/folder-open.png</file>
         <file>icons/app-icon.png</file>
+        <file>icons/pan.png</file>
+        <file>icons/save.png</file>
+        <file>icons/windowing.png</file>
+        <file>icons/zoom-in.png</file>
+        <file>icons/zoom-out.png</file>
+        <file>icons/Export.png</file>
+        <file>icons/angle.png</file>
+        <file>icons/annote.png</file>
+        <file>icons/clear.png</file>
+        <file>icons/length.png</file>
+        <file>icons/redo.png</file>
+        <file>icons/ROI.png</file>
+        <file>icons/rotate.png</file>
+        <file>icons/undo.png</file>
     </qresource>
     <qresource prefix="/theme">
         <file>theme/Base.qss</file>

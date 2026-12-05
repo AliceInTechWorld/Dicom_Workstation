@@ -6,7 +6,7 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>800</width>
+    <width>996</width>
     <height>600</height>
    </rect>
   </property>
@@ -58,8 +58,8 @@
     </widget>
     <addaction name="menuOpen"/>
     <addaction name="actionSave"/>
+    <addaction name="actionExport"/>
     <addaction name="actionExit"/>
-    <addaction name="actionExit_2"/>
    </widget>
    <widget class="QMenu" name="menuEdit">
     <property name="title">
@@ -75,6 +75,8 @@
     </property>
     <addaction name="actionShow_hide_panes"/>
     <addaction name="actionFit_to_Window"/>
+    <addaction name="actionZoom_In"/>
+    <addaction name="actionZoom_Out"/>
     <addaction name="actionReset_View"/>
    </widget>
    <widget class="QMenu" name="menuTools">
@@ -82,7 +84,6 @@
      <string>Tools</string>
     </property>
     <addaction name="actionPan"/>
-    <addaction name="actionZoom"/>
     <addaction name="actionWindowing"/>
     <addaction name="actionLength"/>
     <addaction name="actionROI"/>
@@ -131,13 +132,39 @@
     <bool>false</bool>
    </attribute>
    <addaction name="actionOpenFile"/>
+   <addaction name="actionSave"/>
+   <addaction name="actionExport"/>
+   <addaction name="separator"/>
+   <addaction name="actionZoom_In"/>
+   <addaction name="actionZoom_Out"/>
+   <addaction name="actionPan"/>
+   <addaction name="actionWindowing"/>
+   <addaction name="separator"/>
+   <addaction name="actionLength"/>
+   <addaction name="actionAngle"/>
+   <addaction name="actionROI"/>
+   <addaction name="separator"/>
+   <addaction name="actionRotate"/>
+   <addaction name="actionAnnotate"/>
+   <addaction name="separator"/>
+   <addaction name="actionUndo"/>
+   <addaction name="actionRedo"/>
+   <addaction name="actionClear_Measurements"/>
   </widget>
   <action name="actionSave">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/save.png</normaloff>:/icons/icons/save.png</iconset>
+   </property>
    <property name="text">
     <string>Save</string>
    </property>
   </action>
-  <action name="actionExit">
+  <action name="actionExport">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/Export.png</normaloff>:/icons/icons/Export.png</iconset>
+   </property>
    <property name="text">
     <string>Export</string>
    </property>
@@ -170,6 +197,10 @@
    </property>
   </action>
   <action name="actionRotate">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/rotate.png</normaloff>:/icons/icons/rotate.png</iconset>
+   </property>
    <property name="text">
     <string>Rotate</string>
    </property>
@@ -190,36 +221,55 @@
    </property>
   </action>
   <action name="actionPan">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/pan.png</normaloff>:/icons/icons/pan.png</iconset>
+   </property>
    <property name="text">
     <string>Pan</string>
    </property>
   </action>
-  <action name="actionZoom">
-   <property name="text">
-    <string>Zoom</string>
-   </property>
-  </action>
   <action name="actionWindowing">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/windowing.png</normaloff>:/icons/icons/windowing.png</iconset>
+   </property>
    <property name="text">
     <string>Windowing</string>
    </property>
   </action>
   <action name="actionLength">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/length.png</normaloff>:/icons/icons/length.png</iconset>
+   </property>
    <property name="text">
     <string>Length</string>
    </property>
   </action>
   <action name="actionROI">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/ROI.png</normaloff>:/icons/icons/ROI.png</iconset>
+   </property>
    <property name="text">
     <string>ROI</string>
    </property>
   </action>
   <action name="actionAngle">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/angle.png</normaloff>:/icons/icons/angle.png</iconset>
+   </property>
    <property name="text">
     <string>Angle</string>
    </property>
   </action>
   <action name="actionAnnotate">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/annote.png</normaloff>:/icons/icons/annote.png</iconset>
+   </property>
    <property name="text">
     <string>Annotate</string>
    </property>
@@ -234,29 +284,62 @@
     <string>Fit to Window</string>
    </property>
   </action>
-  <action name="actionReset_View">
+  <action name="actionZoom_In">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/zoom-in.png</normaloff>:/icons/icons/zoom-in.png</iconset>
+   </property>
    <property name="text">
-    <string>Reset View</string>
+    <string>Zoom In</string>
    </property>
   </action>
   <action name="actionUndo">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/undo.png</normaloff>:/icons/icons/undo.png</iconset>
+   </property>
    <property name="text">
     <string>Undo</string>
    </property>
   </action>
   <action name="actionRedo">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/redo.png</normaloff>:/icons/icons/redo.png</iconset>
+   </property>
    <property name="text">
     <string>Redo</string>
    </property>
   </action>
-  <action name="actionExit_2">
+  <action name="actionExit">
    <property name="text">
     <string>Exit</string>
    </property>
   </action>
   <action name="actionClear_Measurements">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/clear.png</normaloff>:/icons/icons/clear.png</iconset>
+   </property>
    <property name="text">
-    <string>Clear Measurements</string>
+    <string>Clear</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::AboutQtRole</enum>
+   </property>
+  </action>
+  <action name="actionZoom_Out">
+   <property name="icon">
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/icons/zoom-out.png</normaloff>:/icons/icons/zoom-out.png</iconset>
+   </property>
+   <property name="text">
+    <string>Zoom Out</string>
+   </property>
+  </action>
+  <action name="actionReset_View">
+   <property name="text">
+    <string>Reset View</string>
    </property>
   </action>
  </widget>
