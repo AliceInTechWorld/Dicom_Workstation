@@ -19,7 +19,7 @@ class MainView : public QMainWindow {
         void onActionOpenFileTriggered();
 
     private:
-        Ui_MainView *ui;
+        Ui_MainView *m_ui;
         StudyBrowserView* m_studyBrowser = nullptr;
         ThumbNailView* m_thumbNailView = nullptr;
 };

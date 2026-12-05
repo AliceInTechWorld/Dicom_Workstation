@@ -7,9 +7,9 @@
 
 MainView::MainView(QWidget *parent)
     : QMainWindow(parent)
-    , ui(new Ui_MainView)
+    , m_ui(new Ui_MainView)
 {
-    ui->setupUi(this);
+    m_ui->setupUi(this);
 
     // Add the StudyBrowserView to the MainWindow.
     m_studyBrowser = new StudyBrowserView(this);
@@ -19,12 +19,12 @@ MainView::MainView(QWidget *parent)
     m_thumbNailView = new ThumbNailView(this);
     addDockWidget(Qt::LeftDockWidgetArea,m_thumbNailView);
 
-    connect(ui->actionOpenFile, &QAction::triggered, this, &MainView::onActionOpenFileTriggered);
+    connect(m_ui->actionOpenFile, &QAction::triggered, this, &MainView::onActionOpenFileTriggered);
 }
 
 MainView::~MainView()
 {
-    delete ui;
+    delete m_ui;
 }
 
 void MainView::onActionOpenFileTriggered()
