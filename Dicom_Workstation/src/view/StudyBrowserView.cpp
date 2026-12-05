@@ -1,11 +1,15 @@
+
 #include "view/StudyBrowserView.h"
+#include "Constants.h"
+
 #include <QFile>
 
-StudyBrowserView::StudyBrowserView(QWidget* parent)
-    : QDockWidget(tr("Study Browser"), parent)
+using dw::app::Constants;
 
+StudyBrowserView::StudyBrowserView(QWidget *parent)
+    : QDockWidget(tr("Study Browser"), parent)
 {
-    setObjectName("studyBrowserView");
+    setObjectName(Constants::DW_STUDYBROWSER_NAME);
     // Fixed pane: no float/close buttons, can't be moved or undocked
     setFeatures(QDockWidget::NoDockWidgetFeatures);
 

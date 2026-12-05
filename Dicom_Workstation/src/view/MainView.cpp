@@ -10,6 +10,7 @@ MainView::MainView(QWidget *parent)
 {
     ui->setupUi(this);
 
+    // Add the StudyBrowserView to the MainWindow.
     m_studyBrowser = new StudyBrowserView(this);
     addDockWidget(Qt::LeftDockWidgetArea, m_studyBrowser);
 

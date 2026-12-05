@@ -8,6 +8,9 @@ namespace dw::app {
         static constexpr const char* DW_APP_NAME    = "My DICOM Viewer Workstation";
         static constexpr const char* DW_APP_VERSION = "0.1.0";
 
+        // ---------- StudyBrowserView ----------
+        static constexpr const char* DW_STUDYBROWSER_NAME    = "StudyBrowserView";
+
         // ---------- Fonts ----------
         static constexpr int DW_DEFAULT_FONTPOINTSIZE = 11;
 

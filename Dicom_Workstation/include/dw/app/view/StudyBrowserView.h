@@ -3,13 +3,13 @@
 
 #include <QDockWidget>
 
-class StudyBrowserView : public QDockWidget
-{
+class StudyBrowserView : public QDockWidget {
+
     Q_OBJECT
 
     public:
-        StudyBrowserView(QWidget* parent = nullptr);
+        explicit StudyBrowserView(QWidget *parent = nullptr);
 
-}; // End of StudyBrowserView
+}; // End of StudyBrowserView class
 
 #endif // STUDYBROWSERVIEW_H
