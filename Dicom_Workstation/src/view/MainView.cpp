@@ -2,6 +2,7 @@
 #include "ui_MainView.h"
 
 #include "view/StudyBrowserView.h"
+#include "view/ThumbNailView.h"
 
 
 MainView::MainView(QWidget *parent)
@@ -13,6 +14,10 @@ MainView::MainView(QWidget *parent)
     // Add the StudyBrowserView to the MainWindow.
     m_studyBrowser = new StudyBrowserView(this);
     addDockWidget(Qt::LeftDockWidgetArea, m_studyBrowser);
+
+    // Add the ThumbnailView to the MainWindow
+    m_thumbNailView = new ThumbNailView(this);
+    addDockWidget(Qt::LeftDockWidgetArea,m_thumbNailView);
 
     connect(ui->actionOpenFile, &QAction::triggered, this, &MainView::onActionOpenFileTriggered);
 }

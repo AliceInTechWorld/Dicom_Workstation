@@ -3,6 +3,8 @@
 #include "Constants.h"
 
 #include <QFile>
+#include <QStandardItemModel>
+#include <QTreeView>
 
 using dw::app::Constants;
 
@@ -17,8 +19,8 @@ StudyBrowserView::StudyBrowserView(QWidget *parent)
     setAllowedAreas(Qt::LeftDockWidgetArea);
 
     // Set Min and Max Width.
-    setMinimumWidth(250);
-    setMaximumWidth(450);
+    setFixedWidth(Constants::DW_STUDYBROWSER_WIDTH);
+    setFixedHeight(Constants::DW_STUDYBROWSER_HEIGHT);
 
     // Load the style for this View.
     QFile styleFile(":/theme/theme/StudyBrowser.qss");

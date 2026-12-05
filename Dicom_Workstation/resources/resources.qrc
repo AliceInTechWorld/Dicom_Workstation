@@ -6,5 +6,6 @@
     <qresource prefix="/theme">
         <file>theme/Base.qss</file>
         <file>theme/StudyBrowser.qss</file>
+        <file>theme/ThumbNail.qss</file>
     </qresource>
 </RCC>

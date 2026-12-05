@@ -20,15 +20,14 @@ add_executable (Dicom_Workstation
 				"src/main.cpp"
 				"src/view/MainView.cpp"
 				"src/view/MainView.ui"
+				"include/dw/app/view/MainView.h"
 				"src/view/StudyBrowserView.cpp"
 				"include/dw/app/view/StudyBrowserView.h"
-				"include/dw/app/view/MainView.h"
 				"include/dw/app/Constants.h"
+				"include/dw/app/view/ThumbNailView.h"
+				"src/view/ThumbNailView.cpp"
 				"resources/resources.qrc"
-				resources/theme/Base.qss
 				include/dw/app/view/StudyBrowserView.h
-				src/view/StudyBrowserView.cpp
-				resources/theme/StudyBrowser.qss
 )
 
 # Where the compiler looks for headers (#include "dw/...").

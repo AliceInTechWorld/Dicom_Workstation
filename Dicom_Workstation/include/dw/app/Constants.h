@@ -10,6 +10,13 @@ namespace dw::app {
 
         // ---------- StudyBrowserView ----------
         static constexpr const char* DW_STUDYBROWSER_NAME    = "StudyBrowserView";
+        static constexpr int DW_STUDYBROWSER_WIDTH  = 250;
+        static constexpr int DW_STUDYBROWSER_HEIGHT = 400;
+
+        // ---------- ThumbNailView ----------
+        static constexpr const char* DW_THUMBVIEW_NAME    = "ThumbNailView";
+        static constexpr int DW_THUMBVIEW_WIDTH  = 250;
+        static constexpr int DW_THUMBVIEW_HEIGHT = 400;
 
         // ---------- Fonts ----------
         static constexpr int DW_DEFAULT_FONTPOINTSIZE = 11;
