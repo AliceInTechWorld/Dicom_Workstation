@@ -27,7 +27,6 @@ add_executable (Dicom_Workstation
 				"include/dw/app/view/ThumbNailView.h"
 				"src/view/ThumbNailView.cpp"
 				"resources/resources.qrc"
-				include/dw/app/view/StudyBrowserView.h
 )
 
 # Where the compiler looks for headers (#include "dw/...").
