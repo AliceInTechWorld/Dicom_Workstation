@@ -18,12 +18,18 @@ find_package(DCMTK CONFIG REQUIRED)
 # Add source to this project's executable.
 add_executable (Dicom_Workstation 
 				"src/main.cpp"
-				"src/view/MainWindow.cpp"
-				"src/view/MainWindow.ui"
-				"include/dw/app/view/MainWindow.h"
+				"src/view/MainView.cpp"
+				"src/view/MainView.ui"
+				"src/view/StudyBrowserView.cpp"
+				"include/dw/app/view/StudyBrowserView.h"
+				"include/dw/app/view/MainView.h"
 				"include/dw/app/Constants.h"
 				"resources/resources.qrc"
-				resources/theme/Base.qss)
+				resources/theme/Base.qss
+				include/dw/app/view/StudyBrowserView.h
+				src/view/StudyBrowserView.cpp
+				resources/theme/StudyBrowser.qss
+)
 
 # Where the compiler looks for headers (#include "dw/...").
 #target_include_directories(Dicom_Workstation PRIVATE include)
