@@ -40,7 +40,7 @@ int main(int argc, char* argv[]) {
     }
 
     MainView mainWindow;
-	mainWindow.showMaximized();
+    mainWindow.showMaximized();
 
 	// TODO : size needs to be adjusted to the screen size. 
 

@@ -21,5 +21,6 @@
         <file>theme/Base.qss</file>
         <file>theme/StudyBrowser.qss</file>
         <file>theme/ThumbNail.qss</file>
+        <file>theme/ImageInfo.qss</file>
     </qresource>
 </RCC>

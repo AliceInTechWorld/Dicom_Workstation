@@ -18,6 +18,15 @@ namespace dw::app {
         static constexpr int DW_THUMBVIEW_WIDTH  = 250;
         static constexpr int DW_THUMBVIEW_HEIGHT = 400;
 
+        // ---------- ImageView ----------
+        static constexpr int DW_IMAGEVIEW_WIDTH = 350;
+        static constexpr int DW_IMAGEVIEW_HEIGHT = 350;
+
+        // ---------- ImageInfoView ----------
+        static constexpr const char* DW_IMAGEINFO_VIEW_NAME = "ImageInfoView";
+        static constexpr int DW_IMAGEINFO_WIDTH  = 350;
+        static constexpr int DW_IMAGEINFO_HEIGHT = 400;
+
         // ---------- Fonts ----------
         static constexpr int DW_DEFAULT_FONTPOINTSIZE = 11;
 

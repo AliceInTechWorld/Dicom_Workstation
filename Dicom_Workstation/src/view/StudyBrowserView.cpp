@@ -9,8 +9,8 @@
 using dw::app::Constants;
 
 StudyBrowserView::StudyBrowserView(QWidget *parent)
-    : QDockWidget(tr("Study Browser"), parent)
-{
+    : QDockWidget(tr("Study Browser"), parent) {
+
     setObjectName(Constants::DW_STUDYBROWSER_NAME);
     // Fixed pane: no float/close buttons, can't be moved or undocked
     setFeatures(QDockWidget::NoDockWidgetFeatures);
@@ -29,4 +29,19 @@ StudyBrowserView::StudyBrowserView(QWidget *parent)
     } else {
         qWarning("Style sheet not found for StudyBrowserView");
     }
+
+    // Tree with sample data
+    auto* tree  = new QTreeView(this);
+    auto* model = new QStandardItemModel(this);
+
+    auto* patient = new QStandardItem("Patient: ALICE");
+    auto* study   = new QStandardItem("Study: CT Head");
+    study->appendRow(new QStandardItem("Series: Axial"));
+    patient->appendRow(study);
+    model->appendRow(patient);
+
+    tree->setModel(model);
+    tree->setHeaderHidden(true);
+    tree->expandAll();
+    setWidget(tree);
 }

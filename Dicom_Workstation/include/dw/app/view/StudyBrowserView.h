@@ -4,7 +4,6 @@
 #include <QDockWidget>
 
 class StudyBrowserView : public QDockWidget {
-
     Q_OBJECT
 
     public:

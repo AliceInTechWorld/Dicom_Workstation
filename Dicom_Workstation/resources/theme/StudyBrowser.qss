@@ -1,0 +1,19 @@
+/* Top part of the frame: the title bar */
+QDockWidget::title {
+    background-color: #0C1B30;
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #2A3F5C;
+    border-bottom: none;                  /* open at the bottom, joins the content */
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+/* Bottom part of the frame: the content area */
+QTreeView {
+    background-color: #0B1A2E;
+    border: 1px solid #2A3F5C;
+    border-top: 1px solid #2A3F5C;        /* line between title and content */
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+}

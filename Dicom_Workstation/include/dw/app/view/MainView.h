@@ -7,6 +7,8 @@
 class Ui_MainView;
 class StudyBrowserView;
 class ThumbNailView;
+class ImageView;
+class ImageInfoView;
 
 class MainView : public QMainWindow {
     Q_OBJECT
@@ -22,6 +24,8 @@ class MainView : public QMainWindow {
         Ui_MainView *m_ui;
         StudyBrowserView* m_studyBrowser = nullptr;
         ThumbNailView* m_thumbNailView = nullptr;
+        ImageView* m_imageView = nullptr;
+        ImageInfoView* m_imageInfoView = nullptr;
 };
 
 #endif // MAINVIEW_H

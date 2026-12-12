@@ -26,6 +26,10 @@ add_executable (Dicom_Workstation
 				"include/dw/app/Constants.h"
 				"include/dw/app/view/ThumbNailView.h"
 				"src/view/ThumbNailView.cpp"
+				"include/dw/app/view/ImageView.h"
+				"src/view/ImageView.cpp"
+				"include/dw/app/view/ImageInfoView.h"
+				"src/view/ImageInfoView.cpp"
 				"resources/resources.qrc"
 )
 
