@@ -30,7 +30,14 @@ add_executable (Dicom_Workstation
 				"src/view/ImageView.cpp"
 				"include/dw/app/view/ImageInfoView.h"
 				"src/view/ImageInfoView.cpp"
+				"include/dw/app/model/DicomInfo.h"
+				"src/model/DicomInfo.cpp"
 				"resources/resources.qrc"
+				include/dw/app/model/DicomFileReader.h
+				src/model/DicomFileReader.cpp
+				include/dw/app/controller/StudyController.h
+				src/controller/StudyController.cpp
+
 )
 
 # Where the compiler looks for headers (#include "dw/...").

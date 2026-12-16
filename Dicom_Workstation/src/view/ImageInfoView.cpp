@@ -26,4 +26,12 @@ ImageInfoView::ImageInfoView(QWidget* parent)
     m_tabWidget->addTab(new QTableWidget(this), tr("Annotations"));
     m_tabWidget->addTab(new QTableWidget(this), tr("DICOM tags"));
     setWidget(m_tabWidget);
+
+    // Load the style for this View.
+    QFile styleFile(":/theme/theme/ImageInfo.qss");
+    if (styleFile.open(QFile::ReadOnly)) {
+        setStyleSheet(styleFile.readAll());
+    } else {
+        qWarning("Style sheet not found for StudyBrowserView");
+    }
 }

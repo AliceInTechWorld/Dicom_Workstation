@@ -14,7 +14,7 @@ ImageView::ImageView(QWidget * parent)
     setBackgroundBrush(Qt::black);
     setFrameShape(QFrame::NoFrame);
 
-    // Placeholder until an image is loaded
+    // Placeholder until an image is loaded as default.
     QGraphicsTextItem* text = m_scene->addText(tr("No image loaded"));
     text->setDefaultTextColor(Qt::gray);
 

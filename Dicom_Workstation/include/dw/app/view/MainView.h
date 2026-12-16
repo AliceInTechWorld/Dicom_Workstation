@@ -20,6 +20,9 @@ class MainView : public QMainWindow {
     private slots:
         void onActionOpenFileTriggered();
 
+    signals:
+        void openFileRequested(QString  filePath);
+
     private:
         Ui_MainView *m_ui;
         StudyBrowserView* m_studyBrowser = nullptr;

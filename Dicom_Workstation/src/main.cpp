@@ -9,6 +9,7 @@
 #include <QFont>
 #include <QIcon>
 #include "view/MainView.h"
+#include "controller/StudyController.h"
 #include "Constants.h"
 
 using dw::app::Constants;
@@ -42,8 +43,10 @@ int main(int argc, char* argv[]) {
     MainView mainWindow;
     mainWindow.showMaximized();
 
-	// TODO : size needs to be adjusted to the screen size. 
+    // TODO : size needs to be adjusted to the screen size.
 
+    // Create all the controllers.
+    StudyController studyCtrl(&mainWindow);
 
 	return app.exec();
 }

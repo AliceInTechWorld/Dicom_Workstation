@@ -5,6 +5,8 @@
 #include "view/ImageView.h"
 #include "view/ImageInfoView.h"
 
+#include <QFileDialog>
+
 MainView::MainView(QWidget *parent)
     : QMainWindow(parent)
     , m_ui(new Ui_MainView) {
@@ -37,7 +39,10 @@ MainView::~MainView()
 
 void MainView::onActionOpenFileTriggered()
 {
-    // TODO
-    QMessageBox::information(this, tr("open dialog"), tr("Opening..."), QMessageBox::Ok | QMessageBox::Cancel);
+    QString filePath = QFileDialog::getOpenFileName(this, tr("Open DICOM File"), QString(), tr("DICOM Files (*.dcm);;All Files (*)"));
+    if (!filePath.isEmpty()) {
+        emit openFileRequested(filePath);
+    }
+
 }
 

@@ -1,0 +1,9 @@
+QDockWidget::title {
+    background-color: #0C1B30;
+    padding: 1px;
+    text-align: left;
+}
+QTabBar::tab {
+    min-width: 90px;
+    padding: 8px 12px;   /* top/bottom 8px, left/right 12px */
+}
