@@ -3,8 +3,7 @@
 #include "Constants.h"
 
 #include <QFile>
-#include <QStandardItemModel>
-#include <QTreeView>
+#include <QTreeWidget>
 
 using dw::app::Constants;
 
@@ -30,18 +29,24 @@ StudyBrowserView::StudyBrowserView(QWidget *parent)
         qWarning("Style sheet not found for StudyBrowserView");
     }
 
-    // Tree with sample data
-    auto* tree  = new QTreeView(this);
-    auto* model = new QStandardItemModel(this);
+    // Create the tree and put it inside the dock
+    m_treeWidget = new QTreeWidget(this);
+    m_treeWidget->setHeaderHidden(true);
+    setWidget(m_treeWidget);
+}
 
-    auto* patient = new QStandardItem("Patient: ALICE");
-    auto* study   = new QStandardItem("Study: CT Head");
-    study->appendRow(new QStandardItem("Series: Axial"));
-    patient->appendRow(study);
-    model->appendRow(patient);
+void StudyBrowserView::populateTree(DicomInfo &dicomInfo){
+    auto* patient = new QTreeWidgetItem(m_treeWidget);
+    patient->setText(0, "Patient: " + dicomInfo.getPatientName());
 
-    tree->setModel(model);
-    tree->setHeaderHidden(true);
-    tree->expandAll();
-    setWidget(tree);
+    auto* study = new QTreeWidgetItem(patient);
+    study->setText(0, "Study: " + dicomInfo.getStudyDesc());
+
+    auto* series = new QTreeWidgetItem(study);
+    series->setText(0, "Series: " + dicomInfo.getSeriesDesc());
+
+    auto* instance = new QTreeWidgetItem(series);
+    instance->setText(0, "Instance " + dicomInfo.getInstanceNum());
+
+    m_treeWidget->expandAll();
 }

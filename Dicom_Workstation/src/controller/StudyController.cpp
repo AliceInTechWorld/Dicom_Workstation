@@ -1,6 +1,7 @@
 #include "controller/StudyController.h"
 #include "model/DicomInfo.h"
 #include "view/MainView.h"
+#include "view/StudyBrowserView.h"
 
 #include <QMessageBox>
 
@@ -21,6 +22,7 @@ void StudyController::onOpenFileRequested(QString  filePath) {
         QMessageBox::warning(m_mainView, tr("Warning"), tr("Cannot read the DICOM file!"));
         return;
     } else {
-        QMessageBox::information(m_mainView, tr("Success"), tr("Can read the DICOM file!"));
+        // Display the data in study browser view.
+        m_mainView->getStudyView()->populateTree(dicomInfo);
     }
 }

@@ -32,17 +32,20 @@ MainView::MainView(QWidget *parent)
     connect(m_ui->actionOpenFile, &QAction::triggered, this, &MainView::onActionOpenFileTriggered);
 }
 
-MainView::~MainView()
-{
+MainView::~MainView() {
     delete m_ui;
 }
 
-void MainView::onActionOpenFileTriggered()
-{
+void MainView::onActionOpenFileTriggered() {
     QString filePath = QFileDialog::getOpenFileName(this, tr("Open DICOM File"), QString(), tr("DICOM Files (*.dcm);;All Files (*)"));
     if (!filePath.isEmpty()) {
         emit openFileRequested(filePath);
     }
 
 }
+
+StudyBrowserView* MainView::getStudyView() {
+    return m_studyBrowser;
+}
+
 

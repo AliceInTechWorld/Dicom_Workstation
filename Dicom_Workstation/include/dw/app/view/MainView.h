@@ -29,6 +29,9 @@ class MainView : public QMainWindow {
         ThumbNailView* m_thumbNailView = nullptr;
         ImageView* m_imageView = nullptr;
         ImageInfoView* m_imageInfoView = nullptr;
+
+    public:
+        StudyBrowserView* getStudyView();
 };
 
 #endif // MAINVIEW_H

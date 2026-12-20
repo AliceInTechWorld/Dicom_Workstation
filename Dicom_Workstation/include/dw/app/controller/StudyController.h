@@ -19,6 +19,7 @@ class StudyController : public QObject {
 
     private slots:
         void onOpenFileRequested(QString  filePath);
+
 };
 
 #endif // STUDYCONTROLLER_H

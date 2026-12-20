@@ -15,8 +15,8 @@ ThumbNailView::ThumbNailView(QWidget *parent)
     setAllowedAreas(Qt::LeftDockWidgetArea);
 
     // Set the width & height
-    setMinimumWidth(Constants::DW_THUMBVIEW_WIDTH);
-    setMaximumHeight(Constants::DW_THUMBVIEW_HEIGHT);
+    setFixedWidth(Constants::DW_THUMBVIEW_WIDTH);
+    setFixedHeight(Constants::DW_THUMBVIEW_HEIGHT);
 
     QFile scriptFile(":/theme/theme/ThumbNail.qss");
     if( scriptFile.open(QFile::ReadOnly)) {
